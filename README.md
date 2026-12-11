@@ -10,7 +10,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **College:** D. Y. Patil College of Engineering and Technology (DYPCET)
 - **Branch / Department:** CSE / First Year (Division A)
 - **Academic Year:** 2026-2027
-- **GitHub:** [Your GitHub Profile]https://github.com/hvwalvekar-max
+- **GitHub:** https://github.com/hvwalvekar-max
 ## 📁 Repository Structure
 
 - `assignment1_a.c` - Syntax error fix (missing `;` and `&`)
